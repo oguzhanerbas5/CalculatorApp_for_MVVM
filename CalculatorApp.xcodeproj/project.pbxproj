@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		39BA5BD52EE311F000495025 /* MVVM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MVVM.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		39BA5BE52EE311F100495025 /* MVVMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MVVMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		39BA5BEF2EE311F100495025 /* MVVMUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MVVMUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39BA5BD52EE311F000495025 /* CalculatorApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CalculatorApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39BA5BE52EE311F100495025 /* CalculatorAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalculatorAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39BA5BEF2EE311F100495025 /* CalculatorAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalculatorAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -85,9 +85,9 @@
 		39BA5BD62EE311F000495025 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				39BA5BD52EE311F000495025 /* MVVM.app */,
-				39BA5BE52EE311F100495025 /* MVVMTests.xctest */,
-				39BA5BEF2EE311F100495025 /* MVVMUITests.xctest */,
+				39BA5BD52EE311F000495025 /* CalculatorApp.app */,
+				39BA5BE52EE311F100495025 /* CalculatorAppTests.xctest */,
+				39BA5BEF2EE311F100495025 /* CalculatorAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		39BA5BD42EE311F000495025 /* MVVM */ = {
+		39BA5BD42EE311F000495025 /* CalculatorApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 39BA5BF92EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVM" */;
+			buildConfigurationList = 39BA5BF92EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorApp" */;
 			buildPhases = (
 				39BA5BD12EE311F000495025 /* Sources */,
 				39BA5BD22EE311F000495025 /* Frameworks */,
@@ -110,16 +110,16 @@
 			fileSystemSynchronizedGroups = (
 				39BA5BD72EE311F000495025 /* MVVM */,
 			);
-			name = MVVM;
+			name = CalculatorApp;
 			packageProductDependencies = (
 			);
 			productName = MVVM;
-			productReference = 39BA5BD52EE311F000495025 /* MVVM.app */;
+			productReference = 39BA5BD52EE311F000495025 /* CalculatorApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		39BA5BE42EE311F100495025 /* MVVMTests */ = {
+		39BA5BE42EE311F100495025 /* CalculatorAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 39BA5BFC2EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVMTests" */;
+			buildConfigurationList = 39BA5BFC2EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorAppTests" */;
 			buildPhases = (
 				39BA5BE12EE311F100495025 /* Sources */,
 				39BA5BE22EE311F100495025 /* Frameworks */,
@@ -133,16 +133,16 @@
 			fileSystemSynchronizedGroups = (
 				39BA5BE82EE311F100495025 /* MVVMTests */,
 			);
-			name = MVVMTests;
+			name = CalculatorAppTests;
 			packageProductDependencies = (
 			);
 			productName = MVVMTests;
-			productReference = 39BA5BE52EE311F100495025 /* MVVMTests.xctest */;
+			productReference = 39BA5BE52EE311F100495025 /* CalculatorAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		39BA5BEE2EE311F100495025 /* MVVMUITests */ = {
+		39BA5BEE2EE311F100495025 /* CalculatorAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 39BA5BFF2EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVMUITests" */;
+			buildConfigurationList = 39BA5BFF2EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorAppUITests" */;
 			buildPhases = (
 				39BA5BEB2EE311F100495025 /* Sources */,
 				39BA5BEC2EE311F100495025 /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				39BA5BF22EE311F100495025 /* MVVMUITests */,
 			);
-			name = MVVMUITests;
+			name = CalculatorAppUITests;
 			packageProductDependencies = (
 			);
 			productName = MVVMUITests;
-			productReference = 39BA5BEF2EE311F100495025 /* MVVMUITests.xctest */;
+			productReference = 39BA5BEF2EE311F100495025 /* CalculatorAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 39BA5BD02EE311F000495025 /* Build configuration list for PBXProject "MVVM" */;
+			buildConfigurationList = 39BA5BD02EE311F000495025 /* Build configuration list for PBXProject "CalculatorApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				39BA5BD42EE311F000495025 /* MVVM */,
-				39BA5BE42EE311F100495025 /* MVVMTests */,
-				39BA5BEE2EE311F100495025 /* MVVMUITests */,
+				39BA5BD42EE311F000495025 /* CalculatorApp */,
+				39BA5BE42EE311F100495025 /* CalculatorAppTests */,
+				39BA5BEE2EE311F100495025 /* CalculatorAppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		39BA5BE72EE311F100495025 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 39BA5BD42EE311F000495025 /* MVVM */;
+			target = 39BA5BD42EE311F000495025 /* CalculatorApp */;
 			targetProxy = 39BA5BE62EE311F100495025 /* PBXContainerItemProxy */;
 		};
 		39BA5BF12EE311F100495025 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 39BA5BD42EE311F000495025 /* MVVM */;
+			target = 39BA5BD42EE311F000495025 /* CalculatorApp */;
 			targetProxy = 39BA5BF02EE311F100495025 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -398,6 +398,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MVVM/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Calculator;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -426,6 +427,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MVVM/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Calculator;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -458,7 +460,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MVVM.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MVVM";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalculatorApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CalculatorApp";
 			};
 			name = Debug;
 		};
@@ -476,7 +478,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MVVM.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MVVM";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalculatorApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CalculatorApp";
 			};
 			name = Release;
 		};
@@ -515,7 +517,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		39BA5BD02EE311F000495025 /* Build configuration list for PBXProject "MVVM" */ = {
+		39BA5BD02EE311F000495025 /* Build configuration list for PBXProject "CalculatorApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39BA5BF72EE311F100495025 /* Debug */,
@@ -524,7 +526,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		39BA5BF92EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVM" */ = {
+		39BA5BF92EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39BA5BFA2EE311F100495025 /* Debug */,
@@ -533,7 +535,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		39BA5BFC2EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVMTests" */ = {
+		39BA5BFC2EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39BA5BFD2EE311F100495025 /* Debug */,
@@ -542,7 +544,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		39BA5BFF2EE311F100495025 /* Build configuration list for PBXNativeTarget "MVVMUITests" */ = {
+		39BA5BFF2EE311F100495025 /* Build configuration list for PBXNativeTarget "CalculatorAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				39BA5C002EE311F100495025 /* Debug */,
